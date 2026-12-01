@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="TRADESTEP helps beginners learn markets, practise with virtual money and build responsible trading habits.">
+  <title>TRADESTEP — Learn. Practise. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-view="home"><span class="brand-mark">T</span><span>TRADE<span class="brand-accent">STEP</span><small>LEARN · PRACTISE · GROW</small></span></a>
+    <nav class="desktop-nav">
+      <a href="#how" data-scroll="how">How it works</a><a href="#academy" data-scroll="academy">Academy</a><a href="#markets" data-scroll="markets">Markets</a>
+    </nav>
+    <div class="top-actions"><button class="btn btn-quiet" id="loginOpen">Log in</button><button class="btn btn-primary" id="signupOpen">Get started <span>↗</span></button><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main id="publicHome">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> YOUR MARKET JOURNEY STARTS HERE</div>
+        <h1>Learn the market.<br><span>Build your edge.</span></h1>
+        <p class="hero-lead">A calmer, smarter way to understand investing and trading. Learn one concept at a time, practise with virtual money, and build habits before taking real-world risks.</p>
+        <div class="hero-actions"><button class="btn btn-primary btn-large" id="heroStart">Start learning free <span>→</span></button><button class="btn btn-outline btn-large" id="exploreDemo">Explore the platform</button></div>
+        <div class="trust-row"><div class="avatar-stack"><i>✓</i><i>₹</i><i>$</i></div><span>Beginner-first learning · Virtual practice · Risk awareness</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-top"><span><i class="live-dot"></i> PRACTICE MARKETS</span><span class="tag">SIMULATED DATA</span></div>
+        <div class="visual-value"><div><small>Practice portfolio</small><strong>₹ 1,00,000</strong></div><span class="positive">Virtual funds</span></div>
+        <div class="chart-labels"><span>Portfolio learning preview</span><span>Illustrative only</span></div>
+        <svg class="hero-chart" viewBox="0 0 560 190" preserveAspectRatio="none" aria-label="Decorative illustrative chart"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#39d6a0" stop-opacity=".27"/><stop offset="1" stop-color="#39d6a0" stop-opacity="0"/></linearGradient></defs><path d="M0 145 C35 130 45 145 78 115 S125 130 158 98 S202 115 235 87 S280 104 312 69 S355 91 390 56 S430 72 463 42 S520 57 560 20 L560 190 L0 190Z" fill="url(#area)"/><path d="M0 145 C35 130 45 145 78 115 S125 130 158 98 S202 115 235 87 S280 104 312 69 S355 91 390 56 S430 72 463 42 S520 57 560 20" fill="none" stroke="#47d9a6" stroke-width="3" stroke-linecap="round"/></svg>
+        <div class="chart-foot"><span>LEARN AT YOUR PACE</span><span>NO REAL ORDERS</span></div>
+      </div>
+    </section>
+
+    <section class="ticker-wrap"><div class="ticker-label">MARKET SNAPSHOT <span>DEMO</span></div><div class="ticker" id="ticker"></div></section>
+
+    <section class="section-wrap section" id="how">
+      <div class="section-heading"><div><div class="eyebrow">A BETTER WAY TO BEGIN</div><h2>Progress with a plan.</h2></div><p>Build understanding before increasing complexity. The journey rewards knowledge and disciplined practice—not luck or short-term profits.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><div class="step-number">01</div><div class="step-icon">◫</div><h3>Learn the basics</h3><p>Understand shares, exchanges, orders, price movements and the language of markets.</p><span>START WITH KNOWLEDGE</span></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-icon">⌁</div><h3>Practise safely</h3><p>Try simulated buy and sell orders with virtual funds. Review what happened and why.</p><span>VIRTUAL MONEY ONLY</span></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-icon">◎</div><h3>Manage your risk</h3><p>Learn position sizing, stop-loss concepts, diversification and emotional discipline.</p><span>PROCESS OVER PROFITS</span></article>
+        <article class="step-card"><div class="step-number">04</div><div class="step-icon">↗</div><h3>Grow independently</h3><p>Build a repeatable learning routine and make informed decisions at your own pace.</p><span>YOUR JOURNEY, YOUR PACE</span></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section market-section" id="markets">
+      <div class="section-heading"><div><div class="eyebrow">TWO MARKETS, ONE LEARNING PATH</div><h2>Explore global markets.</h2></div><p>Start with Indian market concepts and explore US-listed companies too. All instruments in this prototype use illustrative practice prices.</p></div>
+      <div class="market-cards"><div class="market-card"><div class="market-symbol">🇮🇳</div><div><small>INDIA</small><h3>NSE · BSE</h3><p>Explore examples such as Reliance, TCS, Infosys and HDFC Bank.</p></div><span class="market-arrow">↗</span></div><div class="market-card"><div class="market-symbol">🇺🇸</div><div><small>UNITED STATES</small><h3>US EQUITIES</h3><p>Explore examples such as Apple, Microsoft, NVIDIA and Amazon.</p></div><span class="market-arrow">↗</span></div></div>
+    </section>
+
+    <section class="section-wrap section" id="academy">
+      <div class="academy-banner"><div><div class="eyebrow">THE TRADESTEP ACADEMY</div><h2>Small lessons.<br>Stronger foundations.</h2><p>Structured beginner courses, quick knowledge checks and practical learning guides—designed to make market concepts less intimidating.</p><button class="btn btn-primary" id="academyStart">Explore lessons <span>→</span></button></div><div class="academy-art"><div class="book book-back"></div><div class="book book-front"><span>TS</span><b>MARKET<br>FOUNDATIONS</b><small>LEARNING GUIDE · 01</small></div><div class="art-orbit"></div></div></div>
+    </section>
+
+    <section class="section-wrap section levels-section">
+      <div class="section-heading"><div><div class="eyebrow">A GUIDED LEARNING PATH</div><h2>Five stages. One skill at a time.</h2></div><p>Illustrative learning stages. Rupee limits are proposed practice-stage examples, not recommendations or guarantees of safe real-money trading.</p></div>
+      <div class="level-list">
+        <div class="level-row active"><span class="level-badge">01</span><div><b>The Explorer</b><small>Market basics · Orders · Exchanges</small></div><strong>₹100–₹200</strong><em>START HERE</em></div>
+        <div class="level-row"><span class="level-badge">02</span><div><b>The Learner</b><small>Price movements · Reading charts</small></div><strong>₹1,000</strong><em>FOUNDATIONS</em></div>
+        <div class="level-row"><span class="level-badge">03</span><div><b>The Strategist</b><small>Risk controls · Position sizing</small></div><strong>₹2,000–₹5,000</strong><em>BUILD SKILLS</em></div>
+        <div class="level-row"><span class="level-badge">04</span><div><b>The Advanced Trader</b><small>Strategy testing · Trading psychology</small></div><strong>₹5,000–₹10,000</strong><em>DEEPEN PRACTICE</em></div>
+        <div class="level-row"><span class="level-badge">05</span><div><b>The Independent Trader</b><small>Independent research · Ongoing risk review</small></div><strong>Self-managed</strong><em>CONTINUOUS LEARNING</em></div>
+      </div>
+      <p class="fine-print">Progression should be based on lessons, assessments, simulated experience and risk-management competence—not on profit targets. These levels do not authorize or enable live trading.</p>
+    </section>
+
+    <section class="section-wrap final-cta"><div><div class="eyebrow">YOUR NEXT STEP</div><h2>Confidence starts<br>with understanding.</h2><p>Create a demo learner profile and explore the TRADESTEP learning workspace.</p></div><button class="btn btn-primary btn-large" id="finalStart">Create your free account →</button></section>
+  </main>
+
+  <main id="appShell" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand side-brand" href="#" data-panel="overview"><span class="brand-mark">T</span><span>TRADE<span class="brand-accent">STEP</span><small>LEARN · PRACTISE · GROW</small></span></a>
+      <div class="side-caption">WORKSPACE</div>
+      <button class="side-link active" data-panel="overview"><span>⌂</span> Overview</button>
+      <button class="side-link" data-panel="academy"><span>▤</span> Learning academy</button>
+      <button class="side-link" data-panel="practice"><span>⌁</span> Paper trading</button>
+      <button class="side-link" data-panel="portfolio"><span>◫</span> My portfolio</button>
+      <button class="side-link" data-panel="support"><span>♡</span> Help & support</button>
+      <div class="sidebar-bottom"><div class="risk-note"><b>Practice mode</b><p>All orders use virtual funds and illustrative prices.</p></div><button class="side-link" id="logoutBtn"><span>↪</span> Log out</button></div>
+    </aside>
+    <div class="app-main">
+      <header class="app-header"><div><span class="mobile-brand">TRADESTEP</span><small id="breadcrumb">WORKSPACE / OVERVIEW</small></div><div class="header-user"><span class="user-avatar" id="userInitial">T</span><span id="userLabel">Trader</span><button class="btn btn-quiet btn-small" id="headerLogout">Log out</button></div></header>
+      <section id="panelContent" class="panel-content"></section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="footer-brand">TRADE<span>STEP</span></div><p>Education first. Risk awareness always.</p><small>© 2026 TRADESTEP · Prototype experience</small></footer>
+
+  <div class="modal-backdrop hidden" id="authModal">
+    <div class="auth-modal">
+      <button class="modal-close" id="authClose" aria-label="Close">×</button>
+      <div class="modal-logo"><span class="brand-mark">T</span><b>TRADESTEP</b></div>
+      <div class="eyebrow">YOUR LEARNING ACCOUNT</div><h2 id="authTitle">Create your account</h2><p id="authSubtitle">Set up a local demo profile to explore the learning workspace.</p>
+      <form id="authForm">
+        <label id="nameLabel">Your name</label><input id="authName" placeholder="e.g. Alex Morgan" autocomplete="name">
+        <label>Email address</label><input id="authEmail" type="email" placeholder="you@example.com" required autocomplete="email">
+        <label>Password</label><input id="authPassword" type="password" placeholder="At least 8 characters" required minlength="8" autocomplete="new-password">
+        <div class="form-error" id="authError"></div>
+        <button class="btn btn-primary btn-full" id="authSubmit" type="submit">Create demo account →</button>
+      </form>
+      <p class="auth-switch"><span id="authSwitchText">Already have a demo profile?</span> <button id="authSwitch">Log in</button></p>
+      <div class="demo-warning">Prototype only: account details are stored in this browser. Do not use a real password or sensitive personal information. This is not production authentication.</div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
